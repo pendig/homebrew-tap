@@ -1,26 +1,26 @@
 class RuteBayar < Formula
   desc "Payment router CLI and webhook daemon for Indonesian payment gateways"
   homepage "https://github.com/pendig/rute-bayar"
-  version "0.1.6"
+  version "0.1.7"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/pendig/rute-bayar/releases/download/v\#{version}/rutebayar-darwin-arm64"
-      sha256 "6bd3531ccb574e98353dcbf9e4d18c83c5c3ca65e844eae256930ef8f589b5c8"
+      sha256 "02a2081189920a16aaeb60fafaa71a6b6cab8ce393dd9e2a979e04eebb311e54"
     else
       url "https://github.com/pendig/rute-bayar/releases/download/v\#{version}/rutebayar-darwin-amd64"
-      sha256 "2eed4307f5f7455418985f57bb4f13fc0dc0aa69274f212cd2bcd606be8629a3"
+      sha256 "9d6082b4f53996cedf46a714eebdf3ce198cf7803fa39aa948d0552887baea8c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/pendig/rute-bayar/releases/download/v\#{version}/rutebayar-linux-arm64"
-      sha256 "56108bcd5387cb8b5c39eac472e2ee67d7138d28db8af1e3c3d52e16e915ce47"
+      sha256 "dc223ed710dc1529969c0c4b200a388d78b06fa94270b75bd6ff33ec6537ce34"
     else
       url "https://github.com/pendig/rute-bayar/releases/download/v\#{version}/rutebayar-linux-amd64"
-      sha256 "c16e2f6ba83f238f9ab33a0a63f2f5f656ba732199fedea3e683a70e935bb3d8"
+      sha256 "55d72a06271e0250b48d80cbc4ad450b7c2940c937c931f053780307760cecb2"
     end
   end
 
